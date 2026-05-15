@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas Operacionais: O Guia Completo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+
+    <nav class="a11y-toolbar" aria-label="Controles de acessibilidade">
+        <div class="container a11y-controls">
+            <span>Acessibilidade:</span>
+            <button id="btn-contrast" title="Alternar Alto Contraste">🌗 Alto Contraste</button>
+            <button id="btn-text-increase" title="Aumentar Texto">A+</button>
+            <button id="btn-text-decrease" title="Diminuir Texto">A-</button>
+        </div>
+    </nav>
+
+    <nav class="main-tabs container" aria-label="Navegação principal">
+        <button class="main-tab-btn active" onclick="abrirAba(event, 'aba-inicio')">🏠 Início</button>
+        <button class="main-tab-btn" onclick="abrirAba(event, 'aba-sistemas')">💻 Os Sistemas</button>
+        <button class="main-tab-btn" onclick="abrirAba(event, 'aba-comparativo')">⚖️ Comparativo</button>
+        <button class="main-tab-btn" onclick="abrirAba(event, 'aba-analise')">🧠 Análise Crítica</button>
+        <button class="main-tab-btn" onclick="abrirAba(event, 'aba-prompts')">🤖 Prompts</button>
+    </nav>
+
+    <main id="main-content">
+        
+        <section id="aba-inicio" class="tab-content active">
+            <header class="hero">
+                <div class="container">
+                    <h1>Sistemas Operacionais Livres vs Pagos</h1>
+                    <p>Descubra as diferenças, vantagens e qual a melhor escolha para o seu dia a dia.</p>
+                </div>
+            </header>
+            
+            <div class="container section">
+                <div class="home-intro">
+                    <p class="lead-text">Neste guia interativo, exploramos o universo dos sistemas operacionais. Descubra os contrastes entre a filosofia do código aberto e a conveniência dos ecossistemas proprietários corporativos.</p>
+                </div>
+                
+                <div class="home-grid">
+                    <div class="home-card">
+                        <div class="home-card-icon">🔓</div>
+                        <h3>Liberdade e Transparência</h3>
+                        <p>Os sistemas livres (como o Linux) oferecem código aberto, customização extrema e uma comunidade global focada em segurança.</p>
+                    </div>
+                    
+                    <div class="home-card">
+                        <div class="home-card-icon">💼</div>
+                        <h3>Padrão e Conveniência</h3>
+                        <p>Os sistemas pagos (como Windows e macOS) entregam máxima compatibilidade, suporte oficial e são o padrão do mercado de trabalho.</p>
+                    </div>
+                    
+                    <div class="home-card">
+                        <div class="home-card-icon">⚖️</div>
+                        <h3>Qual escolher?</h3>
+                        <p>Não existe uma resposta única. Navegue pelas nossas abas de Comparativo e Análise Crítica para encontrar o sistema perfeito para você.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="aba-sistemas" class="tab-content">
+            <div class="container section">
+                <h2 class="section-title">Conheça os Protagonistas</h2>
+                <div class="os-grid">
+                    
+                    <article class="os-column">
+                        <h3 class="column-title txt-green">🟢 Sistemas Livres</h3>
+                        
+                        <div class="video-container">
+                            <p class="video-title">Como é usar o Linux Mint?</p>
+                            <iframe src="https://www.youtube.com/embed/S2pEEDqS2K0" title="Vídeo demonstrativo Linux" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+
+                        <div class="card"><strong>Ubuntu:</strong> Popular, robusto e amigável.</div>
+                        <div class="card"><strong>Linux Mint:</strong> Perfeito para quem vem do Windows.</div>
+                        <div class="card"><strong>Fedora:</strong> Inovação e tecnologias de ponta.</div>
+                        <div class="card"><strong>Debian:</strong> A rocha da estabilidade.</div>
+                    </article>
+
+                    <article class="os-column">
+                        <h3 class="column-title txt-blue">🔵 Sistemas Pagos</h3>
+                        
+                        <div class="video-container" style="border-color: rgba(96, 165, 250, 0.4);">
+                            <p class="video-title" style="color: var(--blue-text);">Como é usar o Windows 11?</p>
+                            <iframe src="https://www.youtube.com/embed/WntjAMGQKaY" title="Vídeo demonstrativo Windows" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+
+                        <div class="card"><strong>Windows 11:</strong> O padrão global para produtividade.</div>
+                        <div class="card"><strong>macOS:</strong> Integração perfeita e design premium.</div>
+                        <div class="card"><strong>ChromeOS Flex:</strong> Rapidez total focada na nuvem.</div>
+                        <div class="card"><strong>Red Hat (RHEL):</strong> O Linux com suporte empresarial pago.</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="aba-comparativo" class="tab-content">
+            <div class="container section comparison-section">
+                <h2 class="section-title">O Comparativo Detalhado</h2>
+                <div class="comparison-wrapper">
+                    <div class="criteria-list" id="criteria-list" role="tablist"></div>
+                    <div class="criteria-content" id="criteria-content">
+                        <h3 id="content-title">Selecione um critério</h3>
+                        
+                        <div class="comparison-box">
+                            <div class="box-free">
+                                <h4>🟢 Sistemas Livres</h4>
+                                <p id="content-free">Selecione um tópico na lista.</p>
+                            </div>
+                            <div class="box-paid">
+                                <h4>🔵 Sistemas Pagos</h4>
+                                <p id="content-paid">Selecione um tópico na lista.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="verdict-box">
+                            <h4>⚖️ O Veredito</h4>
+                            <p id="content-verdict">O resumo da análise aparecerá aqui.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="aba-analise" class="tab-content">
+            <div class="container section">
+                <h2 class="section-title">Análise Crítica: Qual o melhor caminho?</h2>
+                
+                <div class="analysis-content">
+                    <p class="lead-text">O debate entre sistemas livres e pagos vai muito além da tecnologia; é uma questão de filosofia, modelo de negócios e necessidades do usuário final.</p>
+                    
+                    <div class="analysis-grid">
+                        <div class="analysis-card">
+                            <h3 class="txt-green">A Força do Software Livre</h3>
+                            <p>Os sistemas open-source democratizam o acesso à tecnologia. Eles quebram monopólios corporativos, permitindo que governos, escolas e indivíduos utilizem ferramentas poderosas sem custos de licenciamento. Além disso, a transparência do código garante uma segurança auditável por especialistas globais. É o triunfo da colaboração humana.</p>
+                        </div>
+                        
+                        <div class="analysis-card">
+                            <h3 class="txt-blue">O Valor do Software Pago</h3>
+                            <p>Sistemas proprietários entregam algo inestimável: conveniência e padronização. Ao cobrar licenças, empresas como Microsoft e Apple investem bilhões em design de interface e acordos com desenvolvedores profissionais (como Adobe). Eles entregam um ecossistema pronto, onde "tudo simplesmente funciona".</p>
+                        </div>
+                    </div>
+
+                    <div class="conclusion-box">
+                        <h3>🎯 Conclusão</h3>
+                        <p>Não existe um "vencedor absoluto". Se você é um desenvolvedor, administra servidores, tem um computador antigo ou valoriza sua privacidade extrema, os <strong>Sistemas Livres</strong> são imbatíveis. Porém, se o seu foco é o mercado de trabalho tradicional, edição audiovisual profissional ou jogos de última geração, os <strong>Sistemas Pagos</strong> ainda são ferramentas indispensáveis.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="aba-prompts" class="tab-content">
+            <div class="container section">
+                <h2 class="section-title">Engenharia de Prompt</h2>
+                <p style="text-align: center; margin-bottom: 40px;">Linha do tempo das instruções (prompts) enviadas à Inteligência Artificial para construir este projeto.</p>
+                
+                <div class="timeline">
+                    <div class="timeline-item"><div class="timeline-dot">1</div><div class="timeline-content"><h4 class="prompt-role">🌟 Estrutura e Conteúdo Base</h4><div class="prompt-text">"Crie um site sobre Sistemas Operacionais comparando os Livres e os Pagos. O site precisa ter HTML, CSS e JavaScript, e comparar 12 critérios diferentes..."</div></div></div>
+                    <div class="timeline-item"><div class="timeline-dot">2</div><div class="timeline-content"><h4 class="prompt-role">♿ Acessibilidade</h4><div class="prompt-text">"Coloque acessibilidade para libras tbm."</div></div></div>
+                    <div class="timeline-item"><div class="timeline-dot">3</div><div class="timeline-content"><h4 class="prompt-role">🔧 Correção de Bugs</h4><div class="prompt-text">"Os botões de acessibilidade não funcionam. Esses botões não estão funcionando (envio de captura de tela para correção)."</div></div></div>
+                    <div class="timeline-item"><div class="timeline-dot">4</div><div class="timeline-content"><h4 class="prompt-role">📑 Arquitetura de Navegação</h4><div class="prompt-text">"Separe cada informação em aba ou páginas dentro do site."</div></div></div>
+                    <div class="timeline-item"><div class="timeline-dot">5</div><div class="timeline-content"><h4 class="prompt-role">🎨 Melhoria de UI/UX</h4><div class="prompt-text">"Agora, melhore o estilo, deixe mais moderno e utilize cores um pouco mais escuras."</div></div></div>
+                    <div class="timeline-item"><div class="timeline-dot">6</div><div class="timeline-content"><h4 class="prompt-role">📂 Documentação do Processo</h4><div class="prompt-text">"Faça uma parte no qual mostra os prompts que foram utilizados para montar o site."</div></div></div>
+                    <div class="timeline-item"><div class="timeline-dot">7</div><div class="timeline-content"><h4 class="prompt-role">🎬 Evolução Multimídia e Crítica</h4><div class="prompt-text">"Melhore a aba do inicio, coloque uma parte para um videos em cada tipo de sistema, detalhe um pouco mais a aba comparativo e coloque uma aba de análise critica."</div></div></div>
+                    <div class="timeline-item"><div class="timeline-dot">8</div><div class="timeline-content"><h4 class="prompt-role">🚀 Refatoração Final</h4><div class="prompt-text">"reescreva os códigos" (Consolidação de todos os arquivos do projeto).</div></div></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container"><p>&copy; 2024 Guia de Sistemas Operacionais - Acessibilidade em Foco</p></div>
+    </footer>
+
+    <script>
+        function abrirAba(evento, nomeDaAba) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("main-tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(nomeDaAba).style.display = "block";
+            document.getElementById(nomeDaAba).classList.add("active");
+            evento.currentTarget.classList.add("active");
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            var btnC = document.getElementById('btn-contrast');
+            if(btnC) { btnC.onclick = function() { document.body.classList.toggle('high-contrast'); }; }
+            var size = 100;
+            var btnIn = document.getElementById('btn-text-increase');
+            var btnDe = document.getElementById('btn-text-decrease');
+            if(btnIn) { btnIn.onclick = function() { if(size < 150) { size += 10; document.documentElement.style.fontSize = size + "%"; } }; }
+            if(btnDe) { btnDe.onclick = function() { if(size > 80) { size -= 10; document.documentElement.style.fontSize = size + "%"; } }; }
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>

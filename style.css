@@ -1,0 +1,171 @@
+/* ==========================================
+   VARIÁVEIS DE CORES (TEMA ESCURO MODERNO)
+========================================== */
+:root {
+    --bg-color: #0f172a;
+    --text-color: #cbd5e1;
+    --heading-color: #f8fafc;
+    --hero-bg: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --card-hover: #475569;
+    
+    --green-text: #34d399;
+    --blue-text: #60a5fa;
+    --box-free-bg: #064e3b;
+    --box-free-border: #047857;
+    --box-paid-bg: #1e3a8a;
+    --box-paid-border: #1d4ed8;
+    
+    --tab-bg: #1e293b;
+    --tab-active: #3b82f6;
+    
+    --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+/* ==========================================
+   ALTO CONTRASTE (Acessibilidade)
+========================================== */
+body.high-contrast {
+    --bg-color: #000; --text-color: #fff; --heading-color: #ff0;
+    --hero-bg: #000; --card-bg: #000; --card-border: #fff;
+    --green-text: #0f0; --blue-text: #0ff; --box-free-bg: #000;
+    --box-free-border: #0f0; --box-paid-bg: #000; --box-paid-border: #0ff;
+    --tab-bg: #000; --tab-active: #fff; --shadow-sm: none; --shadow-lg: none;
+}
+
+/* ==========================================
+   CONFIGURAÇÕES GERAIS
+========================================== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { font-size: 100%; transition: font-size 0.3s ease; scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; transition: background-color 0.3s, color 0.3s; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+*:focus-visible { outline: 3px solid var(--tab-active); outline-offset: 3px; }
+
+/* ==========================================
+   BARRA DE ACESSIBILIDADE
+========================================== */
+.a11y-toolbar { background-color: #020617; padding: 12px 0; border-bottom: 1px solid var(--card-border); }
+.a11y-controls { display: flex; justify-content: flex-end; gap: 15px; align-items: center;}
+.a11y-controls span { color: var(--heading-color); font-weight: 600; font-size: 0.9rem;}
+.a11y-controls button { background: var(--card-bg); border: 1px solid var(--card-border); padding: 6px 12px; border-radius: 6px; cursor: pointer; font-weight: bold; color: var(--text-color); transition: all 0.2s; }
+.a11y-controls button:hover { background: var(--card-hover); color: var(--heading-color); }
+
+/* ==========================================
+   MENU DE NAVEGAÇÃO (ABAS)
+========================================== */
+.main-tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: 15px; margin-top: 40px; margin-bottom: 20px; padding-bottom: 15px; border-bottom: 1px solid var(--card-border); }
+.main-tab-btn { background: var(--tab-bg); border: 1px solid var(--card-border); color: var(--text-color); padding: 12px 24px; font-size: 1.05rem; font-weight: 600; border-radius: 8px; cursor: pointer; box-shadow: var(--shadow-sm); transition: all 0.3s ease; }
+.main-tab-btn:hover { background: var(--card-hover); transform: translateY(-2px); color: var(--heading-color); }
+.main-tab-btn.active { background: linear-gradient(135deg, var(--tab-active), #2563eb); color: #ffffff; border-color: transparent; box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4); }
+body.high-contrast .main-tab-btn.active { background: #fff; color: #000; }
+
+.tab-content { display: none; animation: fadeIn 0.4s ease-in-out; }
+.tab-content.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+/* ==========================================
+   CABEÇALHO GERAL
+========================================== */
+.hero { background: var(--hero-bg); padding: 60px 20px; text-align: center; border-radius: 16px; margin-top: 20px; box-shadow: var(--shadow-lg); border: 1px solid var(--card-border); }
+.hero h1 { font-size: 2.5rem; margin-bottom: 15px; color: var(--heading-color); letter-spacing: -0.5px;}
+.section { margin: 50px auto; }
+.section-title { text-align: center; font-size: 2.2rem; color: var(--heading-color); margin-bottom: 40px; }
+.txt-green { color: var(--green-text); }
+.txt-blue { color: var(--blue-text); }
+
+/* ==========================================
+   ABA 1: INÍCIO (Cards Interativos)
+========================================== */
+.home-intro { text-align: center; max-width: 800px; margin: 0 auto 40px auto; }
+.home-intro .lead-text { font-size: 1.15rem; }
+.home-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 20px; }
+.home-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 40px 20px; text-align: center; box-shadow: var(--shadow-sm); transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; }
+.home-card:hover { transform: translateY(-10px); box-shadow: var(--shadow-lg); border-color: var(--tab-active); }
+.home-card-icon { font-size: 3.5rem; margin-bottom: 20px; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.3)); }
+.home-card h3 { color: var(--heading-color); margin-bottom: 15px; font-size: 1.3rem; }
+.home-card p { color: var(--text-color); font-size: 0.95rem; line-height: 1.6; }
+
+/* ==========================================
+   ABA 2: OS SISTEMAS (E Vídeos)
+========================================== */
+.os-grid { display: flex; gap: 40px; flex-wrap: wrap; }
+.os-column { flex: 1; min-width: 300px; }
+.column-title { font-size: 1.5rem; margin-bottom: 25px; padding-bottom: 10px; border-bottom: 2px solid var(--card-border); }
+.card { background: var(--card-bg); border: 1px solid var(--card-border); padding: 24px; margin-bottom: 15px; border-radius: 12px; box-shadow: var(--shadow-sm); transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; }
+.card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); border-color: var(--blue-text); }
+strong { color: var(--heading-color); }
+
+.video-container { width: 100%; margin-bottom: 25px; background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 15px; box-shadow: var(--shadow-sm); }
+.video-title { font-size: 1rem; font-weight: 600; color: var(--green-text); margin-bottom: 10px; text-align: center; }
+.video-container iframe { width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; border: none; }
+
+/* ==========================================
+   ABA 3: COMPARAÇÃO E VEREDITO
+========================================== */
+.comparison-wrapper { display: flex; gap: 30px; }
+.criteria-list { flex: 1; display: flex; flex-direction: column; gap: 12px; max-height: 550px; overflow-y: auto; padding-right: 15px; }
+.criteria-btn { background: var(--card-bg); border: 1px solid var(--card-border); color: var(--text-color); padding: 16px; text-align: left; border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+.criteria-btn:hover { background: var(--card-hover); color: var(--heading-color); }
+.criteria-btn.active { background: var(--heading-color); color: var(--bg-color); border-color: var(--heading-color); }
+.criteria-content { flex: 2; background: var(--card-bg); padding: 35px; border-radius: 16px; border: 1px solid var(--card-border); box-shadow: var(--shadow-lg); }
+#content-title { font-size: 1.6rem; margin-bottom: 25px; padding-bottom: 15px; border-bottom: 1px solid var(--card-border); color: var(--heading-color); }
+.comparison-box { display: flex; gap: 20px; }
+.box-free, .box-paid { flex: 1; padding: 25px; border-radius: 12px; }
+.box-free { background-color: var(--box-free-bg); border: 1px solid var(--box-free-border); }
+.box-paid { background-color: var(--box-paid-bg); border: 1px solid var(--box-paid-border); }
+.box-free h4, .box-paid h4 { margin-bottom: 15px; color: var(--heading-color); font-size: 1.2rem;}
+.box-free p, .box-paid p { color: #f1f5f9; }
+
+.verdict-box { margin-top: 25px; padding: 20px; background: rgba(255, 255, 255, 0.05); border-left: 4px solid var(--tab-active); border-radius: 0 8px 8px 0; }
+.verdict-box h4 { color: var(--heading-color); margin-bottom: 10px; font-size: 1.1rem; }
+.verdict-box p { color: #e2e8f0; font-style: italic; }
+
+/* ==========================================
+   ABA 4: ANÁLISE CRÍTICA
+========================================== */
+.analysis-content { max-width: 900px; margin: 0 auto; }
+.lead-text { font-size: 1.2rem; text-align: center; margin-bottom: 40px; color: var(--text-color); }
+.analysis-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 40px; }
+.analysis-card { background: var(--card-bg); padding: 30px; border-radius: 12px; border: 1px solid var(--card-border); box-shadow: var(--shadow-sm); }
+.analysis-card h3 { margin-bottom: 15px; border-bottom: 1px solid var(--card-border); padding-bottom: 10px; }
+.conclusion-box { background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(52, 211, 153, 0.1)); border: 1px solid var(--card-border); padding: 35px; border-radius: 12px; text-align: center; }
+.conclusion-box h3 { color: var(--heading-color); font-size: 1.5rem; margin-bottom: 15px; }
+
+/* ==========================================
+   ABA 5: SESSÃO DE PROMPTS (Timeline)
+========================================== */
+.timeline { position: relative; max-width: 800px; margin: 0 auto; padding-left: 40px; }
+.timeline::before { content: ''; position: absolute; left: 10px; top: 0; bottom: 0; width: 4px; background: var(--card-border); border-radius: 4px; }
+.timeline-item { position: relative; margin-bottom: 30px; }
+.timeline-dot { position: absolute; left: -48px; top: 10px; width: 36px; height: 36px; background: var(--tab-active); color: #fff; border: 4px solid var(--bg-color); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1rem; z-index: 1; }
+.timeline-content { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 20px; box-shadow: var(--shadow-sm); position: relative; transition: transform 0.2s ease, border-color 0.2s ease; }
+.timeline-content::before { content: ''; position: absolute; left: -10px; top: 18px; width: 0; height: 0; border-top: 10px solid transparent; border-bottom: 10px solid transparent; border-right: 10px solid var(--card-border); }
+.timeline-content::after { content: ''; position: absolute; left: -8px; top: 18px; width: 0; height: 0; border-top: 10px solid transparent; border-bottom: 10px solid transparent; border-right: 10px solid var(--card-bg); }
+.timeline-content:hover { transform: translateX(5px); border-color: var(--blue-text); }
+.timeline-content:hover::before { border-right-color: var(--blue-text); }
+.prompt-role { font-weight: 800; color: var(--heading-color); margin-bottom: 12px; font-size: 1.1rem; }
+.prompt-text { font-family: 'Courier New', Courier, monospace; background: rgba(0, 0, 0, 0.4); padding: 15px; border-radius: 8px; color: var(--green-text); font-size: 1.05rem; border: 1px solid rgba(255, 255, 255, 0.05); line-height: 1.4; }
+
+/* ==========================================
+   RODAPÉ E SCROLLBAR
+========================================== */
+footer { text-align: center; padding: 30px; margin-top: 60px; border-top: 1px solid var(--card-border); font-size: 0.9rem; opacity: 0.8;}
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-color); }
+::-webkit-scrollbar-thumb { background: var(--card-border); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--card-hover); }
+
+/* ==========================================
+   RESPONSIVIDADE (Mobile)
+========================================== */
+@media (max-width: 768px) {
+    .main-tabs { flex-direction: column; padding: 0 20px; }
+    .comparison-wrapper, .comparison-box { flex-direction: column; }
+    .hero { border-radius: 0; }
+    .analysis-grid { grid-template-columns: 1fr; }
+    .timeline { padding-left: 30px; }
+    .timeline-dot { left: -40px; width: 30px; height: 30px; font-size: 0.9rem; top: 15px; }
+}
